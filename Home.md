@@ -4,7 +4,7 @@
      - 회원가입
      - 로그인/로그아웃
 
-2) 마이페이지
+2) [마이페이지](https://github.com/chljidn/docker/blob/master/cos_project3/common/views/auth_views.py)
      - 내 정보 조회/ 내 정보 수정
      - 회원탈퇴
      - 내 좋아요 목록 조회
