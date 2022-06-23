@@ -1,6 +1,6 @@
 ### 사용자 기능 사항
 
-1) 인증
+1) [인증](#https://github.com/chljidn/docker/blob/master/cos_project3/common/views/auth_views.py)
      - 회원가입
      - 로그인/로그아웃
 
