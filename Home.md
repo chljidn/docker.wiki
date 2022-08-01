@@ -1,24 +1,26 @@
 ### 사용자 기능 사항
 
-1) [인증](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/common/views/auth_views.py#L15)
-     - 회원가입
-     - 로그인/로그아웃
+1) 인증
+     - [회원가입](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/common/views/auth_views.py#L15)
+     - [로그인](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/common/views/auth_views.py#L36)
 
-2) [마이페이지](https://github.com/chljidn/docker/blob/master/cos_project3/common/views/auth_views.py)
-     - 내 정보 조회/ 내 정보 수정
-     - 회원탈퇴
-     - 내 좋아요 목록 조회
-     - 내 리뷰 목록 조회
-     - 내 추천 목록 조회/삭제
-     - 내 QNA 목록 조회
+
+2) 마이페이지
+     - [내 정보 조회](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/common/views/auth_views.py#L71)
+       - 정보 : 내 상세 정보, 좋아요 목록, 리뷰 목록, 추천 목록, QNA 목록
+     - [내 정보 수정](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/common/views/auth_views.py#L93)
+     - [회원탈퇴](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/common/views/auth_views.py#L101)
+
 
 3) 화장품 추천
-     - 이미지 업로드 및 화장품 추천 
-     - 추천 목록 조회/삭제/엑셀 파일 다운로드(마이 페이지)
+     - [이미지 업로드 및 화장품 추천](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/app/views.py#L27) 
+     - [내 추천 목록 조회](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/app/views.py#L48)
+     - [내 추천 파일 다운로드](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/app/views.py#L66)
+     - [내 추천 파일 삭제](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/app/views.py#L79)
 
 4) 좋아요
-     - 좋아요 생성/ 좋아요 삭제
-     - 내 좋아요 목록 확인(마이 페이지)
+     - [좋아요 생성/ 좋아요 삭제](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/app/views.py#L93)
+     - [내 좋아요 목록 확인](https://github.com/chljidn/docker/blob/36f9d90f429318bb8ac57aa6beca71280a246070/cos_project3/common/views/auth_views.py#L71)
 
 5) QNA 
      - 전체 QNA 리스트 조회 
